@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureShip - Security Scanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2>🛡 SecureShip</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#scanner">Scanner</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <h1>Scan. Fix. Ship Securely.</h1>
+
+        <p>
+            Find security vulnerabilities before
+            deploying your application.
+        </p>
+
+        <a href="#scanner" class="btn">
+            Start Scanning
+        </a>
+
+    </section>
+
+    <!-- Scanner Section -->
+    <section id="scanner" class="scanner">
+
+        <h2>Security Scanner</h2>
+
+        <p>Enter your GitHub repository URL</p>
+
+        <input
+            type="url"
+            id="repoURL"
+            placeholder="https://github.com/username/project"
+        >
+
+        <p>OR upload your project ZIP file</p>
+
+        <input
+            type="file"
+            id="zipFile"
+            accept=".zip"
+        >
+
+        <br><br>
+
+        <button onclick="startScan()">
+            Start Security Scan
+        </button>
+
+        <p id="status"></p>
+
+    </section>
+
+    <!-- Security Modules -->
+    <section id="features" class="features">
+
+        <h2>Our Security Modules</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🔑 Secret Scanner</h3>
+                <p>Detects hard-coded API keys,
+                tokens and passwords.</p>
+            </div>
+
+            <div class="card">
+                <h3>☁ Cloud & IaC Checker</h3>
+                <p>Finds public storage buckets
+                and open permissions.</p>
+            </div>
+
+            <div class="card">
+                <h3>🐳 Docker / K8s Linter</h3>
+                <p>Detects insecure Docker
+                and Kubernetes configurations.</p>
+            </div>
+
+            <div class="card">
+                <h3>📦 Dependency CVE Check</h3>
+                <p>Identifies outdated libraries
+                with known vulnerabilities.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+   <section class="modules">
+    <h2>Security Modules</h2>
+
+    <div class="module-grid">
+      <div class="module-card">
+    <h3>Secret Scanner</h3>
+    <p>Detects exposed passwords and API keys.</p>
+    <span class="module-status">● Active</span>
+</div>
+
+        <div class="module-card">
+            <h3>Cloud / IaC Checker</h3>
+            <p>Checks infrastructure configuration risks.</p>
+            <span class="module-status">● Active</span>
+        </div>
+
+        <div class="module-card">
+            <h3>Docker / Kubernetes Linter</h3>
+            <p>Checks container and Kubernetes configuration.</p>
+            <span class="module-status">● Active</span>
+        </div>
+
+        <div class="module-card">
+            <h3>Dependency CVE Checker</h3>
+            <p>Identifies reported vulnerable dependencies.</p>
+            <div class="module-card"></div>
+        </div>
+    </div>
+</section>
+<!-- Scan Results -->
+<section class="results" id="results">
+
+    <h2>Scan Results</h2>
+
+    <div id="resultContent">
+        <p>No scan performed yet.</p>
+    </div>
+
+</section>
+
+    <footer>
+        <p>© 2026 SecureShip | Scan. Fix. Ship Securely.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
